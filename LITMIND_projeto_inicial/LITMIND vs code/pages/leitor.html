@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LITMIND | Leitor</title>
+  <link rel="stylesheet" href="../css/leitor.css">
+</head>
+<body>
+  <header>
+    <a href="livro.html">←</a>
+    <strong>DOM CASMURRO</strong>
+    <button id="themeBtn">☾</button>
+  </header>
+
+  <main class="reader">
+    <p class="chapter">CAPÍTULO I</p>
+    <h1>Do título</h1>
+
+    <article id="text">
+      <p>
+        Aqui ficará o conteúdo do livro. Nesta tela vamos implementar a leitura
+        digital, troca de capítulo, tamanho da fonte, tipo de fonte, cores,
+        modo noturno, anotações e destaque de trechos.
+      </p>
+      <p>
+        Esta primeira versão é apenas a estrutura do leitor. Na próxima etapa
+        podemos carregar o conteúdo real do livro e criar todos os controles.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <button>‹ Página</button>
+    <button>A−</button>
+    <button>A+</button>
+    <button>✎ Anotar</button>
+    <button>› Página</button>
+  </footer>
+
+  <script>
+    document.getElementById("themeBtn").addEventListener("click", () => {
+      document.body.classList.toggle("dark");
+    });
+
+    document.querySelector("button:nth-child(2)").addEventListener("click", () => {
+      document.getElementById("text").style.fontSize =
+        Math.max(14, parseInt(getComputedStyle(document.getElementById("text")).fontSize) - 2) + "px";
+    });
+
+    document.querySelector("button:nth-child(3)").addEventListener("click", () => {
+      document.getElementById("text").style.fontSize =
+        (parseInt(getComputedStyle(document.getElementById("text")).fontSize) + 2) + "px";
+    });
+  </script>
+</body>
+</html>

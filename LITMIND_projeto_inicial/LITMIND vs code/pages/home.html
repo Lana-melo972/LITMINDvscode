@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>LITMIND | Início</title>
+
+  <link rel="stylesheet" href="../css/home.css">
+</head>
+
+<body>
+
+  <!-- =====================================================
+       HEADER
+       ===================================================== -->
+
+  <header class="top-header">
+
+    <a href="home.html" class="logo">
+
+      <div class="logo-book">
+        <span></span>
+        <span></span>
+      </div>
+
+      <div>
+        <h1>LITMIND</h1>
+        <p>BIBLIOTECA VIRTUAL</p>
+      </div>
+
+    </a>
+
+
+    <div class="header-actions">
+
+      <button class="notification-btn" title="Notificações">
+        ♡
+      </button>
+
+      <button id="menuBtn" class="menu-btn" title="Abrir menu">
+        ☰
+      </button>
+
+    </div>
+
+  </header>
+
+
+  <!-- =====================================================
+       CONTEÚDO PRINCIPAL
+       ===================================================== -->
+
+  <main>
+
+
+    <!-- ===================================================
+         BOAS-VINDAS
+         =================================================== -->
+
+    <section class="welcome-section">
+
+      <div>
+
+        <span class="welcome-small">
+          BEM-VINDO AO LITMIND
+        </span>
+
+        <h2>
+          O que você<br>
+          quer <span>ler hoje?</span>
+        </h2>
+
+        <p>
+          Explore livros, descubra histórias e encontre
+          novos conhecimentos em um só lugar.
+        </p>
+
+      </div>
+
+
+      <div class="welcome-decoration">
+
+        <div class="floating-book book-a">
+          📖
+        </div>
+
+        <div class="floating-book book-b">
+          📚
+        </div>
+
+        <span class="star star-one">✦</span>
+        <span class="star star-two">✧</span>
+
+      </div>
+
+    </section>
+
+
+    <!-- ===================================================
+         PESQUISA
+         =================================================== -->
+
+    <section class="search-section">
+
+      <div class="search-box">
+
+        <span class="search-icon">
+          ⌕
+        </span>
+
+        <input
+          id="searchInput"
+          type="text"
+          placeholder="Pesquisar por título, autor ou categoria..."
+        >
+
+        <button class="search-button">
+          Buscar
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- ===================================================
+         BANNER
+         =================================================== -->
+
+    <section class="banner">
+
+      <div class="banner-content">
+
+        <span>
+          DESTAQUE DA SEMANA
+        </span>
+
+        <h2>
+          Grandes histórias<br>
+          nunca saem de moda.
+        </h2>
+
+        <p>
+          Redescubra os clássicos da literatura brasileira.
+        </p>
+
+        <button
+          class="banner-button"
+          onclick="abrirLivro('Dom Casmurro')"
+        >
+          Explorar coleção
+        </button>
+
+      </div>
+
+
+      <div class="banner-books">
+
+        <div class="banner-book back-book">
+          SENHORA
+        </div>
+
+        <div class="banner-book front-book">
+          DOM<br>
+          CASMURRO
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ===================================================
+         CLÁSSICOS
+         =================================================== -->
+
+    <section class="library-section">
+
+      <div class="section-heading">
+
+        <div>
+
+          <span>
+            EXPLORE
+          </span>
+
+          <h2>
+            Clássicos da Literatura
+          </h2>
+
+        </div>
+
+        <button class="view-all">
+          Ver todos →
+        </button>
+
+      </div>
+
+
+      <div class="books-grid">
+
+
+        <!-- DOM CASMURRO -->
+
+        <article
+          class="book-card"
+          data-title="Dom Casmurro"
+        >
+
+          <div class="favorite">
+            ♡
+          </div>
+
+          <div
+            class="book-cover dom-casmurro"
+            onclick="abrirLivro('Dom Casmurro')"
+          >
+
+            <span>
+              DOM<br>
+              CASMURRO
+            </span>
+
+            <small>
+              MACHADO DE ASSIS
+            </small>
+
+          </div>
+
+          <div class="book-info">
+
+            <h3>
+              Dom Casmurro
+            </h3>
+
+            <p>
+              Machado de Assis
+            </p>
+
+            <div class="book-bottom">
+
+              <span>
+                Literatura
+              </span>
+
+              <button onclick="abrirLivro('Dom Casmurro')">
+                Ler
+              </button>
+
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <!-- SENHORA -->
+
+        <article
+          class="book-card"
+          data-title="Senhora"
+        >
+
+          <div class="favorite">
+            ♡
+          </div>
+
+          <div
+            class="book-cover senhora"
+            onclick="abrirLivro('Senhora')"
+          >
+
+            <span>
+              SENHORA
+            </span>
+
+            <small>
+              JOSÉ DE ALENCAR
+            </small>
+
+          </div>
+
+          <div class="book-info">
+
+            <h3>
+              Senhora
+            </h3>
+
+            <p>
+              José de Alencar
+            </p>
+
+            <div class="book-bottom">
+
+              <span>
+                Literatura
+              </span>
+
+              <button onclick="abrirLivro('Senhora')">
+                Ler
+              </button>
+
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <!-- O CORTIÇO -->
+
+        <article
+          class="book-card"
+          data-title="O Cortiço"
+        >
+
+          <div class="favorite">
+            ♡
+          </div>
+
+          <div
+            class="book-cover cortico"
+            onclick="abrirLivro('O Cortiço')"
+          >
+
+            <span>
+              O<br>
+              CORTIÇO
+            </span>
+
+            <small>
+              ALUÍSIO AZEVEDO
+            </small>
+
+          </div>
+
+          <div class="book-info">
+
+            <h3>
+              O Cortiço
+            </h3>
+
+            <p>
+              Aluísio Azevedo
+            </p>
+
+            <div class="book-bottom">
+
+              <span>
+                Literatura
+              </span>
+
+              <button onclick="abrirLivro('O Cortiço')">
+                Ler
+              </button>
+
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <!-- SONETOS -->
+
+        <article
+          class="book-card"
+          data-title="Sonetos"
+        >
+
+          <div class="favorite">
+            ♡
+          </div>
+
+          <div
+            class="book-cover sonetos"
+            onclick="abrirLivro('Sonetos')"
+          >
+
+            <span>
+              SONETOS
+            </span>
+
+            <small>
+              LITERATURA
+            </small>
+
+          </div>
+
+          <div class="book-info">
+
+            <h3>
+              Sonetos
+            </h3>
+
+            <p>
+              Literatura clássica
+            </p>
+
+            <div class="book-bottom">
+
+              <span>
+                Poesia
+              </span>
+
+              <button onclick="abrirLivro('Sonetos')">
+                Ler
+              </button>
+
+            </div>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- ===================================================
+         CONTINUE LENDO
+         =================================================== -->
+
+    <section class="continue-section">
+
+      <div class="section-heading">
+
+        <div>
+
+          <span>
+            SUA LEITURA
+          </span>
+
+          <h2>
+            Continue lendo
+          </h2>
+
+        </div>
+
+      </div>
+
+
+      <div class="continue-card">
+
+        <div class="continue-cover">
+          DOM<br>
+          CASMURRO
+        </div>
+
+        <div class="continue-info">
+
+          <span>
+            ÚLTIMA LEITURA
+          </span>
+
+          <h3>
+            Dom Casmurro
+          </h3>
+
+          <p>
+            Machado de Assis
+          </p>
+
+          <div class="progress-area">
+
+            <div class="progress-top">
+              <span>
+                Capítulo 3
+              </span>
+
+              <span>
+                65%
+              </span>
+            </div>
+
+            <div class="progress">
+              <div></div>
+            </div>
+
+          </div>
+
+          <button
+            onclick="abrirLivro('Dom Casmurro')"
+          >
+            Continuar leitura →
+          </button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- =====================================================
+       MENU LATERAL
+       ===================================================== -->
+
+  <div id="menuOverlay" class="menu-overlay"></div>
+
+
+  <aside id="sideMenu">
+
+    <div class="side-header">
+
+      <div>
+
+        <span>
+          LITMIND
+        </span>
+
+        <h2>
+          Menu
+        </h2>
+
+      </div>
+
+      <button id="closeMenu">
+        ×
+      </button>
+
+    </div>
+
+
+    <div class="profile-mini">
+
+      <div class="profile-avatar">
+        ♡
+      </div>
+
+      <div>
+
+        <strong>
+          Minha biblioteca
+        </strong>
+
+        <span>
+          Acesse seus livros
+        </span>
+
+      </div>
+
+    </div>
+
+
+    <nav>
+
+      <button>
+        <span>⌂</span>
+        Início
+      </button>
+
+      <button>
+        <span>♡</span>
+        Favoritos
+      </button>
+
+      <button>
+        <span>◷</span>
+        Histórico
+      </button>
+
+      <button>
+        <span>♙</span>
+        Perfil
+      </button>
+
+      <div class="menu-divider"></div>
+
+      <button>
+        <span>⚙</span>
+        Configurações
+      </button>
+
+      <button>
+        <span>?</span>
+        Ajuda
+      </button>
+
+      <button>
+        <span>✉</span>
+        Fale conosco
+      </button>
+
+    </nav>
+
+
+    <div class="side-footer">
+
+      <span>
+        Leia. Aprenda. Descubra.
+      </span>
+
+    </div>
+
+  </aside>
+
+
+  <script src="../js/home.js"></script>
+
+</body>
+</html>

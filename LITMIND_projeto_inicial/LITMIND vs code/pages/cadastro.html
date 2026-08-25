@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LITMIND | Cadastro</title>
+  <link rel="stylesheet" href="../css/login.css">
+</head>
+<body>
+  <main class="login-page">
+    <section class="brand">
+      <h1>LITMIND</h1>
+      <p>BIBLIOTECA VIRTUAL</p>
+    </section>
+
+    <section class="login-card">
+      <h2>Criar conta</h2>
+
+      <form id="cadastroForm">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" placeholder="Digite seu nome" required>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" placeholder="Digite seu e-mail" required>
+
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" placeholder="Crie uma senha" required>
+
+        <button type="submit" class="primary-btn">CADASTRAR</button>
+        <a href="login.html" class="secondary-btn">Voltar para login</a>
+      </form>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById("cadastroForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+      alert("Cadastro realizado com sucesso!");
+      window.location.href = "login.html";
+    });
+  </script>
+</body>
+</html>

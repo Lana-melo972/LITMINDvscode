@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LITMIND | Livro</title>
+  <link rel="stylesheet" href="../css/livro.css">
+</head>
+<body>
+  <main class="book-page">
+    <a href="home.html" class="back">← Voltar</a>
+
+    <p class="category">CLÁSSICOS DA LITERATURA</p>
+
+    <section class="book-info">
+      <div class="cover">DOM<br>CASMURRO</div>
+
+      <div class="details">
+        <h1 id="titulo">Dom Casmurro</h1>
+        <p class="author">Machado de Assis</p>
+        <p>
+          Um clássico da literatura brasileira apresentado em uma biblioteca
+          virtual para leitura e estudos.
+        </p>
+
+        <div class="actions">
+          <button onclick="lerLivro()">📖 Ler</button>
+          <button id="favorite">★ Favoritar</button>
+          <button>↓ Download</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const titulo = localStorage.getItem("litmind_livro_selecionado");
+    if (titulo) document.getElementById("titulo").textContent = titulo;
+
+    function lerLivro() {
+      window.location.href = "leitor.html";
+    }
+
+    document.getElementById("favorite").addEventListener("click", function() {
+      this.textContent = "★ Favoritado";
+      localStorage.setItem("litmind_favorito", document.getElementById("titulo").textContent);
+    });
+  </script>
+</body>
+</html>
